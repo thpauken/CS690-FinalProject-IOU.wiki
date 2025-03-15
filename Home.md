@@ -27,11 +27,26 @@ We are creating an application to track financial balances between individuals. 
 # Use Cases
 
 ## UC1: Expense Tracking
-User should be able to create a new expense record to track a payment for which others owe the user money.
+Create and manage expense records to track payments made for shared costs.
+###Functional Requirements:
+* Log in and create new expense records with custom names.
+* Expense records can split expenses evenly, or assigned varied amounts owed to individuals.
+* Add users who owe money to the expense records, and amounts.  
+* Ability to save, view, edit, delete the expense reports. 
+* Store payments as "unpaid" by default, and offer ability to update to "paid".
+* Store the date each payment was settled, for reporting.
 
 ## UC2: Outstanding Debts
 User should be able to see a clear list of payments they still owe other users, and other users owe them.
+### Functional Requirements:
+* View list of amounts owed by, or owed to the user.
+* Ability to mark debts as "paid" directly from this outstanding debts interface.
 
 ## UC3: Payment Reporting
-User should be able to see a clear list of payments made and received.
+User can view and search payment histories:
+* A reporting interface that lists payments made and received.
+* Searching feature for transitions by date, user, or expense record.
+
+
+
 
