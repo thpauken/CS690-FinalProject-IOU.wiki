@@ -26,4 +26,12 @@ We are creating an application to track financial balances between individuals. 
 
 # Use Cases
 
-UC1
+## UC1: Expense Tracking
+User should be able to create a new expense record to track a payment for which others owe the user money.
+
+## UC2: Outstanding Debts
+User should be able to see a clear list of payments they still owe other users, and other users owe them.
+
+## UC3: Payment Reporting
+User should be able to see a clear list of payments made and received.
+
