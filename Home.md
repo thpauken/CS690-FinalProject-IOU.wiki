@@ -44,6 +44,7 @@ User should be able to see a clear list of payments they still owe other users, 
 
 ## UC3: Payment Reporting
 User can view and search payment histories:
+### Functional Requirements:
 * A reporting interface that lists payments made and received.
 * Searching feature for transitions by date, user, or expense record.
 
