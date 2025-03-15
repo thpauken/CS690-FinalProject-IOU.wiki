@@ -28,7 +28,7 @@ We are creating an application to track financial balances between individuals. 
 
 ## UC1: Expense Tracking
 Create and manage expense records to track payments made for shared costs.
-###Functional Requirements:
+### Functional Requirements:
 * Log in and create new expense records with custom names.
 * Expense records can split expenses evenly, or assigned varied amounts owed to individuals.
 * Add users who owe money to the expense records, and amounts.  
