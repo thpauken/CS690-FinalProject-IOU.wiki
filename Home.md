@@ -1,6 +1,6 @@
-Welcome to the CS690-FinalProject-IOU wiki!
+# Welcome to the CS690-FinalProject-IOU wiki!
 
-<u>**Project Scenario: A Day in the Life of Jamie**</u>
+# <u>**Project Scenario: A Day in the Life of Jamie**</u>
 
 **Morning**<br>
 Jamie grabs a coffee and looks at the receipt from last night's dinner with friends. They promised to split the bill, but Jamie ended up paying for everyone. "I need to remind them to send me their share," Jamie mutters, folding the receipt into a wallet already cluttered with others. 
@@ -18,3 +18,12 @@ After work, Jamie stops by the store to grab snacks for the apartment. While wai
 
 **Evening**<br>
 Back home, Jamie tries to reconcile the bills for the apartment. There’s a stack of receipts, random Venmo payments, and unanswered texts. Frustrated, Jamie decides to call it a night, thinking, “I need a better way to track this stuff.”
+
+
+# Business Requirement
+
+We are creating an application to track financial balances between individuals. The application aims to reduce the likelihood of missed repayments and provide clear records of shared expenses, improving accountability in cost-sharing arrangements.
+
+# Use Cases
+
+UC1
