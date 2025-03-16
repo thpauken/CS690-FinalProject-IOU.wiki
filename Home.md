@@ -30,18 +30,18 @@ We are creating an application to track financial balances between individuals. 
 Create and manage expense records to track payments made for shared costs.
 ### Functional Requirements:
 * FR1: [Log in and create new expense records with custom names.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/1)
-* FR2: Expense records can split expenses evenly, or assigned varied amounts owed to individuals.
-* FR3: Add users who owe money to the expense records, and amounts.  
-* FR4: Ability to save, view, edit, delete the expense records. 
-* FR5: Store payments as "unpaid" by default, and offer ability to update to "paid".
-* FR6: Store the date each payment was settled, for reporting.
+* FR2: [Expense records can split expenses evenly, or assigned varied amounts owed to individuals.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/2)
+* FR3: [Add users who owe money to the expense records, and amounts.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/3)  
+* FR4: [Ability to save, view, edit, delete the expense records.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/4)
+* FR5: [Store payments as "unpaid" by default, and offer ability to update to "paid".](https://github.com/thpauken/CS690-FinalProject-IOU/issues/5)
+* FR6: [Store the date each payment was settled, for reporting.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/6)
 
-* NFR1: User interface should be easy to navigate, forward and backward in the workflow. 
-* NFR2: User interface should be simple and easy to read
-* NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
-* NFR4: The codebase should be formatted consistently for easy readability and maintenance.
-* NFR5: System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.
-* NFR6: Creating a new expense report should take an experienced user no more than 1 minute.
+* NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
+* NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
+* NFR3: [User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/9)
+* NFR4: [The codebase should be formatted consistently for easy readability and maintenance.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/10)
+* NFR5: [System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/11)
+* NFR6: [Creating a new expense report should take an experienced user no more than 1 minute.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/13)
 
 
 ## UC2: Outstanding Debts
