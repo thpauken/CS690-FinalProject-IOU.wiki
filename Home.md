@@ -40,8 +40,9 @@ Create and manage expense records to track payments made for shared costs.
 * NFR2: User interface should be simple and easy to read
 * NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
 * NFR4: The codebase should be formatted consistently for easy readability and maintenance.
-
-
+* NFR5: System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.
+* NFR6: Creating a new expense report should take an experienced user no more than 1 minute.
+* NFR7: A maintenance programmer experienced with the system should be able to modify existing functionality in 10 hours or less.
 
 
 ## UC2: Outstanding Debts
@@ -49,20 +50,28 @@ User should be able to see a clear list of payments they still owe other users, 
 ### Functional Requirements:
 * FR1: View list of amounts owed by, or owed to the user.
 * FR2: Ability to mark debts as "paid" directly from this outstanding debts interface.
+
 * NFR1: User interface should be easy to navigate, forward and backward in the workflow. 
 * NFR2: User interface should be simple and easy to read
 * NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
 * NFR4: The codebase should be formatted consistently for easy readability and maintenance.
+* NFR5: System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.
+* NFR6: Finding a list of the user's unpaid debts should take an experienced user no more than 30 seconds.
+* NFR7: A maintenance programmer experienced with the system should be able to modify existing functionality in 10 hours or less.
+
 
 ## UC3: Payment Reporting
 User can view and search payment histories:
 ### Functional Requirements:
 * FR1: A reporting interface that lists payments made and received.
 * FR2: Searching feature for transitions by date, user, or expense record.
+
 * NFR1: User interface should be easy to navigate, forward and backward in the workflow. 
 * NFR2: User interface should be simple and easy to read
 * NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
 * NFR4: The codebase should be formatted consistently for easy readability and maintenance.
+* NFR5: System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.
+* NFR7: A maintenance programmer experienced with the system should be able to modify existing reporting functionality in 10 hours or less.
 
 
 
