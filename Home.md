@@ -37,7 +37,9 @@ Create and manage expense records to track payments made for shared costs.
 * FR6: Store the date each payment was settled, for reporting.
 
 * NFR1: User interface should be easy to navigate, forward and backward in the workflow. 
-* NFR2: 
+* NFR2: User interface should be simple and easy to read
+* NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
+* NFR4: The codebase should be formatted consistently for easy readability and maintenance.
 
 
 
@@ -45,14 +47,22 @@ Create and manage expense records to track payments made for shared costs.
 ## UC2: Outstanding Debts
 User should be able to see a clear list of payments they still owe other users, and other users owe them.
 ### Functional Requirements:
-* View list of amounts owed by, or owed to the user.
-* Ability to mark debts as "paid" directly from this outstanding debts interface.
+* FR1: View list of amounts owed by, or owed to the user.
+* FR2: Ability to mark debts as "paid" directly from this outstanding debts interface.
+* NFR1: User interface should be easy to navigate, forward and backward in the workflow. 
+* NFR2: User interface should be simple and easy to read
+* NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
+* NFR4: The codebase should be formatted consistently for easy readability and maintenance.
 
 ## UC3: Payment Reporting
 User can view and search payment histories:
 ### Functional Requirements:
-* A reporting interface that lists payments made and received.
-* Searching feature for transitions by date, user, or expense record.
+* FR1: A reporting interface that lists payments made and received.
+* FR2: Searching feature for transitions by date, user, or expense record.
+* NFR1: User interface should be easy to navigate, forward and backward in the workflow. 
+* NFR2: User interface should be simple and easy to read
+* NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
+* NFR4: The codebase should be formatted consistently for easy readability and maintenance.
 
 
 
