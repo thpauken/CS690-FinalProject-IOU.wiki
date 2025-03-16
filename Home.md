@@ -32,7 +32,7 @@ Create and manage expense records to track payments made for shared costs.
 * FR1: Log in and create new expense records with custom names.
 * FR2: Expense records can split expenses evenly, or assigned varied amounts owed to individuals.
 * FR3: Add users who owe money to the expense records, and amounts.  
-* FR4: Ability to save, view, edit, delete the expense reports. 
+* FR4: Ability to save, view, edit, delete the expense records. 
 * FR5: Store payments as "unpaid" by default, and offer ability to update to "paid".
 * FR6: Store the date each payment was settled, for reporting.
 
