@@ -47,15 +47,15 @@ Create and manage expense records to track payments made for shared costs.
 ## UC2: Outstanding Debts
 User should be able to see a clear list of payments they still owe other users, and other users owe them.
 ### Functional Requirements:
-* FR1: View list of amounts owed by, or owed to the user.
-* FR2: Ability to mark debts as "paid" directly from this outstanding debts interface.
+* [FR1: View list of amounts owed by, or owed to the user.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/14)
+* [FR2: Ability to mark debts as "paid" directly from this outstanding debts interface.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/15)
 
 * NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
 * NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
 * NFR3: [User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/9)
 * NFR4: [The codebase should be formatted consistently for easy readability and maintenance.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/10)
 * NFR5: [System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/11)
-* NFR6: Finding a list of the user's unpaid debts should take an experienced user no more than 30 seconds.
+* [NFR6: Finding a list of the user's unpaid debts should take an experienced user no more than 30 seconds.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/16)
 
 
 ## UC3: Payment Reporting
