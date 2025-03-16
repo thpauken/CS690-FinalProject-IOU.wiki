@@ -71,5 +71,7 @@ User can view and search payment histories:
 * NFR5: [System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/11)
 
 
-
+## Constraints: 
+* This application must use dotnet version 8
+* This application will use a console project as the user interface
 
