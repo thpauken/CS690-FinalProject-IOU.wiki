@@ -56,7 +56,6 @@ User should be able to see a clear list of payments they still owe other users, 
 * NFR4: The codebase should be formatted consistently for easy readability and maintenance.
 * NFR5: System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.
 * NFR6: Finding a list of the user's unpaid debts should take an experienced user no more than 30 seconds.
-* NFR7: A maintenance programmer experienced with the system should be able to modify existing functionality in 10 hours or less.
 
 
 ## UC3: Payment Reporting
@@ -70,7 +69,6 @@ User can view and search payment histories:
 * NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
 * NFR4: The codebase should be formatted consistently for easy readability and maintenance.
 * NFR5: System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.
-* NFR7: A maintenance programmer experienced with the system should be able to modify existing reporting functionality in 10 hours or less.
 
 
 
