@@ -47,8 +47,8 @@ Create and manage expense records to track payments made for shared costs.
 ## UC2: Outstanding Debts
 User should be able to see a clear list of payments they still owe other users, and other users owe them.
 ### Functional Requirements:
-* [FR1: View list of amounts owed by, or owed to the user.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/14)
-* [FR2: Ability to mark debts as "paid" directly from this outstanding debts interface.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/15)
+* FR1: [View list of amounts owed by, or owed to the user.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/14)
+* FR2: [Ability to mark debts as "paid" directly from this outstanding debts interface.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/15)
 
 * NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
 * NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
@@ -61,7 +61,7 @@ User should be able to see a clear list of payments they still owe other users, 
 ## UC3: Payment Reporting
 User can view and search payment histories:
 ### Functional Requirements:
-* FR1: A reporting interface that lists payments made and received.
+* FR1: [A reporting interface that lists payments made and received.]
 * FR2: Searching feature for transitions by date, user, or expense record.
 
 * NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
