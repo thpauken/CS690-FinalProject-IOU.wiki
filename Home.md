@@ -29,12 +29,18 @@ We are creating an application to track financial balances between individuals. 
 ## UC1: Expense Tracking
 Create and manage expense records to track payments made for shared costs.
 ### Functional Requirements:
-* Log in and create new expense records with custom names.
-* Expense records can split expenses evenly, or assigned varied amounts owed to individuals.
-* Add users who owe money to the expense records, and amounts.  
-* Ability to save, view, edit, delete the expense reports. 
-* Store payments as "unpaid" by default, and offer ability to update to "paid".
-* Store the date each payment was settled, for reporting.
+* FR1: Log in and create new expense records with custom names.
+* FR2: Expense records can split expenses evenly, or assigned varied amounts owed to individuals.
+* FR3: Add users who owe money to the expense records, and amounts.  
+* FR4: Ability to save, view, edit, delete the expense reports. 
+* FR5: Store payments as "unpaid" by default, and offer ability to update to "paid".
+* FR6: Store the date each payment was settled, for reporting.
+
+* NFR1: User interface should be easy to navigate, forward and backward in the workflow. 
+* NFR2: 
+
+
+
 
 ## UC2: Outstanding Debts
 User should be able to see a clear list of payments they still owe other users, and other users owe them.
