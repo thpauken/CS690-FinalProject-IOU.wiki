@@ -61,8 +61,8 @@ User should be able to see a clear list of payments they still owe other users, 
 ## UC3: Payment Reporting
 User can view and search payment histories:
 ### Functional Requirements:
-* FR1: [A reporting interface that lists payments made and received.]
-* FR2: Searching feature for transitions by date, user, or expense record.
+* FR1: [A reporting interface that lists payments made and received.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/17)
+* FR2: [Searching feature for payments by date, user, or expense record.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/18)
 
 * NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
 * NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
