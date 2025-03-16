@@ -50,11 +50,11 @@ User should be able to see a clear list of payments they still owe other users, 
 * FR1: View list of amounts owed by, or owed to the user.
 * FR2: Ability to mark debts as "paid" directly from this outstanding debts interface.
 
-* NFR1: User interface should be easy to navigate, forward and backward in the workflow. 
-* NFR2: User interface should be simple and easy to read
-* NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
-* NFR4: The codebase should be formatted consistently for easy readability and maintenance.
-* NFR5: System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.
+* NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
+* NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
+* NFR3: [User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/9)
+* NFR4: [The codebase should be formatted consistently for easy readability and maintenance.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/10)
+* NFR5: [System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/11)
 * NFR6: Finding a list of the user's unpaid debts should take an experienced user no more than 30 seconds.
 
 
@@ -64,11 +64,11 @@ User can view and search payment histories:
 * FR1: A reporting interface that lists payments made and received.
 * FR2: Searching feature for transitions by date, user, or expense record.
 
-* NFR1: User interface should be easy to navigate, forward and backward in the workflow. 
-* NFR2: User interface should be simple and easy to read
-* NFR3: User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input. 
-* NFR4: The codebase should be formatted consistently for easy readability and maintenance.
-* NFR5: System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.
+* NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
+* NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
+* NFR3: [User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/9)
+* NFR4: [The codebase should be formatted consistently for easy readability and maintenance.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/10)
+* NFR5: [System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/11)
 
 
 
