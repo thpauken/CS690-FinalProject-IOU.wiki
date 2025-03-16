@@ -37,7 +37,7 @@ At the main menu, choosing Outstanding Debts will generate a list of unpaid expe
 <img width="665" alt="Screenshot 2025-03-16 at 2 42 19 PM" src="https://github.com/user-attachments/assets/fe41ee9f-04c3-4fbd-8091-ecb1895455be" />
 
 
-# Reporing Tool
+# Reporting Tool
 
 At the main menu, choosing the Reporting Tool will prompt the user to search.
 <img width="660" alt="Screenshot 2025-03-16 at 2 44 20 PM" src="https://github.com/user-attachments/assets/24ad8181-7a8b-4172-9ee2-04c561abd63b" />
