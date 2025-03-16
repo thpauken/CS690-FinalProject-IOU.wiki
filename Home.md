@@ -42,7 +42,6 @@ Create and manage expense records to track payments made for shared costs.
 * NFR4: The codebase should be formatted consistently for easy readability and maintenance.
 * NFR5: System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.
 * NFR6: Creating a new expense report should take an experienced user no more than 1 minute.
-* NFR7: A maintenance programmer experienced with the system should be able to modify existing functionality in 10 hours or less.
 
 
 ## UC2: Outstanding Debts
