@@ -28,6 +28,7 @@ We are creating an application to track financial balances between individuals. 
 
 ## UC1: Expense Tracking
 Create and manage expense records to track payments made for shared costs.
+[Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#expense-records)
 ### Functional Requirements:
 * FR1: [Log in and create new expense records with custom names.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/1)
 * FR2: [Expense records can split expenses evenly, or assigned varied amounts owed to individuals.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/2)
@@ -46,6 +47,7 @@ Create and manage expense records to track payments made for shared costs.
 
 ## UC2: Outstanding Debts
 User should be able to see a clear list of payments they still owe other users, and other users owe them.
+[Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#outstanding-debts)
 ### Functional Requirements:
 * FR1: [View list of amounts owed by, or owed to the user.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/14)
 * FR2: [Ability to mark debts as "paid" directly from this outstanding debts interface.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/15)
@@ -60,6 +62,7 @@ User should be able to see a clear list of payments they still owe other users, 
 
 ## UC3: Payment Reporting
 User can view and search payment histories:
+[Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#reporting-tool)
 ### Functional Requirements:
 * FR1: [A reporting interface that lists payments made and received.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/17)
 * FR2: [Searching feature for payments by date, user, or expense record.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/18)
@@ -75,3 +78,5 @@ User can view and search payment histories:
 * This application must use dotnet version 8
 * This application will use a console project as the user interface
 
+
+## [Prototype Page](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#main-menu)
