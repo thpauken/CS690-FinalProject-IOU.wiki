@@ -26,22 +26,21 @@ We are creating an application to track financial balances between individuals. 
 
 # Use Cases
 
-## UC0: Logging Into the Application: 
-Users should be able to log into the application for a secure experience. 
-* FR1:
+## UC1: Logging Into the Application: 
+Description: Users should be able to log into the application for a secure and personalized experience.
+[Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#login-screen)
+* FR1: [User enters a username and password to access the application](https://github.com/thpauken/CS690-FinalProject-IOU/issues/19)
 
 ## UC1: Creating Expense Records
-Create expense records to track payments made for shared costs.
+Description: Users can create expense records to track payments made for shared costs.
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#expense-records)
 ### Functional Requirements:
-* FR1: [Log in and create new expense records with custom names.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/1)
-* FR2: [Expense records can split expenses evenly, or assigned varied amounts owed to individuals.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/2)
-* FR3: [Add users who owe money to the expense records, and amounts.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/3)  
-* FR4: [Ability to save, view, edit, delete the expense records.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/4)
-* FR5: [Store payments as "unpaid" by default, and offer ability to update to "paid".](https://github.com/thpauken/CS690-FinalProject-IOU/issues/5)
-* FR6: [Store the date each payment was settled, for reporting.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/6)
-
-* NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
+* FR2 [Create new expense records with custom names.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/1)
+* FR3: [Expense records can split expenses evenly, or assigned varied amounts owed to individuals.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/2)
+* FR4: [Add users who owe money to the expense records, and amounts.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/3)  
+* FR10: [Payment amounts should be stored as "Unpaid" by default](
+https://github.com/thpauken/CS690-FinalProject-IOU/issues/20)
+* NFR1: [User interface should be easy to navigate](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
 * NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
 * NFR3: [User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/9)
 * NFR4: [The codebase should be formatted consistently for easy readability and maintenance.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/10)
@@ -49,29 +48,42 @@ Create expense records to track payments made for shared costs.
 * NFR6: [Creating a new expense report should take an experienced user no more than 1 minute.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/13)
 
 
-## UC2: Outstanding Debts
-User should be able to see a clear list of payments they still owe other users, and other users owe them.
-[Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#outstanding-debts)
-### Functional Requirements:
-* FR1: [View list of amounts owed by, or owed to the user.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/14)
-* FR2: [Ability to mark debts as "paid" directly from this outstanding debts interface.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/15)
+## UC2: Editing Expense Records
+Description: Users can edit existing expense records
+* FR5: [Ability to save, view, edit, delete the expense records](https://github.com/thpauken/CS690-FinalProject-IOU/issues/4)
+* FR6: [User can update stored payments to "paid" status](https://github.com/thpauken/CS690-FinalProject-IOU/issues/5)
+* FR7: [Store the date each payment was settled, for reporting.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/6)
 
-* NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
+* NFR1: [User interface should be easy to navigate](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
 * NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
 * NFR3: [User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/9)
 * NFR4: [The codebase should be formatted consistently for easy readability and maintenance.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/10)
 * NFR5: [System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/11)
-* NFR6: [Finding a list of the user's unpaid debts should take an experienced user no more than 30 seconds.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/16)
 
 
-## UC3: Payment Reporting
-User can view and search payment histories:
+## UC3: Outstanding Debts
+Description: User should be able to see a clear list of payments they still owe other users, and other users owe them.
+[Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#outstanding-debts)
+### Functional Requirements:
+* FR8: [View list of amounts owed by, or owed to the user.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/14)
+* FR9: [Ability to mark debts as "paid" directly from this outstanding debts interface.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/15)
+
+* NFR1: [User interface should be easy to navigate](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
+* NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
+* NFR3: [User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/9)
+* NFR4: [The codebase should be formatted consistently for easy readability and maintenance.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/10)
+* NFR5: [System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/11)
+* NFR7: [Finding a list of the user's unpaid debts should take an experienced user no more than 30 seconds.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/16)
+
+
+## UC4: Payment Reporting
+Description: User can view and search payment histories 
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#reporting-tool)
 ### Functional Requirements:
-* FR1: [A reporting interface that lists payments made and received.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/17)
-* FR2: [Searching feature for payments by date, user, or expense record.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/18)
+* FR11: [A reporting interface that lists payments made and received.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/17)
+* FR12: [Searching feature for payments by date, user, or expense record.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/18)
 
-* NFR1: [User interface should be easy to navigate, forward and backward in the workflow.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
+* NFR1: [User interface should be easy to navigate](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
 * NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
 * NFR3: [User interface should handle errors in a clear manner, giving the user clear feedback if they provide an unacceptable input, and allow users to re-enter the input.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/9)
 * NFR4: [The codebase should be formatted consistently for easy readability and maintenance.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/10)
