@@ -29,9 +29,10 @@ We are creating an application to track financial balances between individuals. 
 ## UC1: Logging Into the Application: 
 Description: Users should be able to log into the application for a secure and personalized experience.
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#login-screen)
+* FR13: [System should allow new users to create an account] (https://github.com/thpauken/CS690-FinalProject-IOU/issues/21)
 * FR1: [User enters a username and password to access the application](https://github.com/thpauken/CS690-FinalProject-IOU/issues/19)
 
-## UC1: Creating Expense Records
+## UC2: Creating Expense Records
 Description: Users can create expense records to track payments made for shared costs.
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#expense-records)
 ### Functional Requirements:
@@ -48,7 +49,7 @@ https://github.com/thpauken/CS690-FinalProject-IOU/issues/20)
 * NFR6: [Creating a new expense report should take an experienced user no more than 1 minute.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/13)
 
 
-## UC2: Editing Expense Records
+## UC3: Editing Expense Records
 Description: Users can edit existing expense records
 * FR5: [Ability to save, view, edit, delete the expense records](https://github.com/thpauken/CS690-FinalProject-IOU/issues/4)
 * FR6: [User can update stored payments to "paid" status](https://github.com/thpauken/CS690-FinalProject-IOU/issues/5)
@@ -61,7 +62,7 @@ Description: Users can edit existing expense records
 * NFR5: [System should be easy to install and run from the command line interface on Windows or Mac. Should not take users more than 20 minutes to be up and running.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/11)
 
 
-## UC3: Outstanding Debts
+## UC4: Outstanding Debts
 Description: User should be able to see a clear list of payments they still owe other users, and other users owe them.
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#outstanding-debts)
 ### Functional Requirements:
