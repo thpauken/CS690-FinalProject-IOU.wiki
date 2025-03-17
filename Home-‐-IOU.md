@@ -40,6 +40,7 @@ Description: Users can create expense records to track payments made for shared 
 * FR2 [Create new expense records with custom names.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/1)
 * FR3: [Expense records can split expenses evenly, or assigned varied amounts owed to individuals.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/2)
 * FR4: [Add users who owe money to the expense records, and amounts.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/3)  
+* FR14: [Expense records should store creating user](https://github.com/thpauken/CS690-FinalProject-IOU/issues/23)
 * FR10: [Payment amounts should be stored as "Unpaid" by default](
 https://github.com/thpauken/CS690-FinalProject-IOU/issues/20)
 * NFR1: [User interface should be easy to navigate](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
