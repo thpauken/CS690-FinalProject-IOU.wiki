@@ -22,12 +22,16 @@ Back home, Jamie tries to reconcile the bills for the apartment. There’s a sta
 
 # Business Requirement
 
-We are creating an application to track financial balances between individuals. The application aims to reduce the likelihood of missed repayments and provide clear records of shared expenses, improving accountability in cost-sharing arrangements.
+We are creating an application to track financial balances between individuals. The application aims to reduce the likelihood of missed repayments by 90% and provide clear records of shared expenses, improving accountability in cost-sharing arrangements.
 
 # Use Cases
 
-## UC1: Expense Tracking
-Create and manage expense records to track payments made for shared costs.
+## UC0: Logging Into the Application: 
+Users should be able to log into the application for a secure experience. 
+* FR1:
+
+## UC1: Creating Expense Records
+Create expense records to track payments made for shared costs.
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#expense-records)
 ### Functional Requirements:
 * FR1: [Log in and create new expense records with custom names.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/1)
