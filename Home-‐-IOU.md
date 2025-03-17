@@ -31,6 +31,7 @@ Description: Users should be able to log into the application for a secure and p
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#login-screen)
 * FR13: [System should allow new users to create an account](https://github.com/thpauken/CS690-FinalProject-IOU/issues/21)
 * FR1: [User enters a username and password to access the application](https://github.com/thpauken/CS690-FinalProject-IOU/issues/19)
+* NFR8: [Application should be scalable to multiple users](https://github.com/thpauken/CS690-FinalProject-IOU/issues/22)
 
 ## UC2: Creating Expense Records
 Description: Users can create expense records to track payments made for shared costs.
