@@ -51,6 +51,7 @@ https://github.com/thpauken/CS690-FinalProject-IOU/issues/20)
 
 ## UC3: Editing Expense Records
 Description: Users can edit existing expense records
+[Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#editing-an-existing-record)
 * FR5: [Ability to save, view, edit, delete the expense records](https://github.com/thpauken/CS690-FinalProject-IOU/issues/4)
 * FR6: [User can update stored payments to "paid" status](https://github.com/thpauken/CS690-FinalProject-IOU/issues/5)
 * FR7: [Store the date each payment was settled, for reporting.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/6)
