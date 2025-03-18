@@ -99,4 +99,4 @@ Description: User can view and search payment histories
 * This application will use a console project as the user interface
 
 
-## [Prototype Page](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#main-menu)
+## [Prototype Page](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#login-screen)
