@@ -27,7 +27,8 @@ Splitting manually, user is prompted to enter names and amounts owed individuall
 ## Editing an existing record
 
 If a user wants to edit an existing record, they are presented with a list of existing records to edit.
-<img width="660" alt="Screenshot 2025-03-16 at 2 26 36 PM" src="https://github.com/user-attachments/assets/88efefbd-4021-4d88-8ea3-38b4696fcda7" />
+![image](https://github.com/user-attachments/assets/e2d6b0c3-8750-4b0f-b09e-f1ebc6d5f2bd)
+
 
 Once a record is chosen, the user can either continue to edit or return. 
 <img width="575" alt="Screenshot 2025-03-16 at 3 02 56 PM" src="https://github.com/user-attachments/assets/2226cf12-8e85-4c79-8df5-308e40196c4d" />
