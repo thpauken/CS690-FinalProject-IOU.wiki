@@ -30,7 +30,7 @@ If a user wants to edit an existing record, they are presented with a list of ex
 ![image](https://github.com/user-attachments/assets/a2ffd516-36df-4966-9537-7763fc8e37d4)
 
 
-Once a record is chosen, the user can either continue to edit or return. 
+Once a record is chosen, the user can either continue to edit, delete, or return. 
 ![image](https://github.com/user-attachments/assets/e2d6b0c3-8750-4b0f-b09e-f1ebc6d5f2bd)
 
 
