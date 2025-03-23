@@ -80,7 +80,7 @@ Description: User should be able to see a clear list of payments they still owe 
 * NFR7: [Finding a list of the user's unpaid debts should take an experienced user no more than 30 seconds.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/16)
 
 
-## UC4: Payment Reporting
+## UC5: Payment Reporting
 Description: User can view and search payment histories 
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#reporting-tool)
 ### Functional Requirements:
