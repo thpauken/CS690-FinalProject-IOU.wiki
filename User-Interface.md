@@ -1,5 +1,3 @@
-# Logging Into the Application
-
 * User starts the application
   * User creates an account or logs in
 
