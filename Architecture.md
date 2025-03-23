@@ -1,4 +1,4 @@
-The IOU Application will leverage a traditional Monolithic Architecture. 
+The IOU Application will leverage a traditional Monolithic Architecture, all programmed in C# as a .NET solution.
 
 There will be four layers to the application: 
 
