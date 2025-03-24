@@ -1,3 +1,5 @@
+This application will be created as a .NET solution and run by the user via the command line interface.
+
 * User starts the application
   * User creates an account or logs in
 
