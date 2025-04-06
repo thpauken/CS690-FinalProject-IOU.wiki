@@ -100,9 +100,7 @@ This feature is currently **not implemented**.
 You will see the following message:
 
 <pre>
-```
 Reporting Activity is not implemented yet.
-```
 </pre>
 ---
 
