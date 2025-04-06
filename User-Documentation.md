@@ -18,12 +18,10 @@ See the [Deployment Guide](../wiki/Deployment-Guide) for installation and setup 
 Upon launching the application, you will see the following:
 
 <pre>
-```
 Welcome to IOU! Your expense sharing solution  
 Choose an option (1 or 2)  
 1. Log in  
 2. Create Account  
-```
 </pre>
 
 
@@ -53,13 +51,11 @@ Choose an option (1 or 2)
 
 After successfully logging in or creating an account, you will see:
 <pre>
-```
 Welcome. Please choose a mode:
 	1.	Expense Records
 	2.	Outstanding Debts
 	3.	Reporting Activity
 	4.	Quit
-```
 </pre>
 ---
 
@@ -67,11 +63,9 @@ Welcome. Please choose a mode:
 
 Select this to manage your expense records. You’ll be presented with:
 <pre>
-```
 Do you want to:
 	1.	Create a new expense record
 	2.	Delete an expense record
-```
 </pre>
 #### ➕ Create a New Expense Record
 
