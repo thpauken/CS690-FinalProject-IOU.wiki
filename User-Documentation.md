@@ -18,10 +18,9 @@ See the [Deployment Guide](../wiki/Deployment-Guide) for installation and setup 
 Upon launching the application, you will see the following:
 
 <pre>
-Welcome to IOU! Your expense sharing solution  
-Choose an option (1 or 2)  
-1. Log in  
-2. Create Account  
+> Log in
+  Create Account
+  Quit 
 </pre>
 
 
@@ -31,7 +30,6 @@ Choose an option (1 or 2)
 
 ### 1. Log In
 
-- Select option `1` to log in.
 - Enter your **username** and **password** when prompted.
 - If credentials are correct, you'll proceed to the **Main Menu**.
 - If credentials are incorrect or no account exists, an error message will appear.
@@ -40,7 +38,6 @@ Choose an option (1 or 2)
 
 ### 2. Create Account
 
-- Select option `2` to create a new account.
 - Enter a unique **username** and **password**.
 - If the username already exists, you'll be prompted to choose another.
 - After account creation, you’ll be taken to the **Main Menu**.
@@ -51,25 +48,24 @@ Choose an option (1 or 2)
 
 After successfully logging in or creating an account, you will see:
 <pre>
-Welcome. Please choose a mode:
-	1.	Expense Records
-	2.	Outstanding Debts
-	3.	Reporting Activity
-	4.	Quit
+> Expense Records
+  Outstanding Debts
+  Reporting Activity
+  Quit
 </pre>
 ---
 
-### 1. Expense Records
+### Expense Records
 
 Select this to manage your expense records. You’ll be presented with:
 <pre>
-Do you want to:
-	1.	Create a new expense record
-	2.	Delete an expense record
+> Create a new expense record
+  Delete an expense record
+  Go Back
 </pre>
 #### Create a New Expense Record
 
-- Enter a name for the expense record.
+- Choose a name for your expense record
 - Add debts by entering the **name** of the person and the **amount** they owe.
 - Type `done` when finished adding debts.
 - The expense record and debts will be saved automatically.
@@ -77,9 +73,9 @@ Do you want to:
 #### Delete an Expense Record
 
 - View a numbered list of existing records.
-- Enter the number of the record you'd like to delete.
-- Confirm deletion by typing `yes`.
-- The selected record and all associated debts will be removed.
+- Select the record you'd like to delete
+- Confirm deletion by selecting "Yes"
+- The selected record and all associated debts will be deleted.
 
 ---
 
@@ -88,9 +84,9 @@ Do you want to:
 - View a list of debts **owed to you**.
 - If there are unpaid debts, they will be listed with their amounts and debtors.
 - To mark a debt as paid:
-  - Enter the number corresponding to the debt.
-  - It will be marked as `"Paid"` in the system.
-- Type `return` to go back to the **Main Menu**.
+  - Select the debt from the outstanding debts list
+  - Confirm by selecting "Yes, mark as paid"
+  - Select `No, go back` to go back to the **Main Menu**.
 
 ---
 
@@ -106,7 +102,7 @@ Reporting Activity is not implemented yet.
 
 ### 4. Quit
 
-- Select option `4` to safely exit the application.
+- Select option `Quit` to safely exit the application.
 
 ---
 
