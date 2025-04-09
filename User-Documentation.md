@@ -11,7 +11,7 @@
 ### Run the Application
 
 Launch the application by running the `.dll` file using the terminal.  
-See the [Deployment Guide](../wiki/Deployment-Guide) for installation and setup instructions.
+See the [Deployment Documentation](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Deployment-Documentation) for installation and setup instructions.
 
 ### Welcome Screen
 
