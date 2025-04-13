@@ -84,8 +84,7 @@ Description: User should be able to see a clear list of payments they still owe 
 Description: User can view and search payment histories 
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#reporting-tool)
 ### Functional Requirements:
-* FR11: [A reporting interface that lists payments made and received.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/17)
-* FR12: [Searching feature for payments by date, user, or expense record.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/18)
+* FR12: [Payment Reporting mode to list payments received by logged in user](https://github.com/thpauken/CS690-FinalProject-IOU/issues/18)
 
 * NFR1: [User interface should be easy to navigate](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
 * NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
