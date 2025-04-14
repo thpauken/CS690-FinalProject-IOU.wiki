@@ -50,12 +50,10 @@ https://github.com/thpauken/CS690-FinalProject-IOU/issues/20)
 * NFR6: [Creating a new expense report should take an experienced user no more than 1 minute.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/13)
 
 
-## UC3: Updating Expense Records
-Description: Users can update existing expense records
+## UC3: Deleting Expense Records
+Description: Users can delete existing expense records
 [Prototype](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#editing-an-existing-record)
-* FR5: [User can, view, edit, delete existing expense records](https://github.com/thpauken/CS690-FinalProject-IOU/issues/4)
-* FR6: [User can update stored payments to "paid" status](https://github.com/thpauken/CS690-FinalProject-IOU/issues/5)
-* FR7: [Store the date each payment was settled, for reporting.](https://github.com/thpauken/CS690-FinalProject-IOU/issues/6)
+* FR5: [User can delete existing expense records](https://github.com/thpauken/CS690-FinalProject-IOU/issues/4)
 
 * NFR1: [User interface should be easy to navigate](https://github.com/thpauken/CS690-FinalProject-IOU/issues/7) 
 * NFR2: [User interface should be simple and easy to read](https://github.com/thpauken/CS690-FinalProject-IOU/issues/8)
