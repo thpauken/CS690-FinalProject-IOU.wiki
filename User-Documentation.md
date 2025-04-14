@@ -51,7 +51,7 @@ After successfully logging in or creating an account, you will see:
 > Expense Records
   Outstanding Debts
   Reporting Activity
-  Quit
+  Go Back
 </pre>
 ---
 
@@ -92,11 +92,17 @@ Select this to manage your expense records. You’ll be presented with:
 
 ### 3. Reporting Activity
 
-This feature is currently **not implemented**.  
-You will see the following message:
-
+Selecting this activity will display to the user a list of debts paid to them. 
+Example: 
 <pre>
-Reporting Activity is not implemented yet.
+Paid Debts previously owed to you:
+
+Person: sam
+Expense Record: florida
+Amount Paid: 100
+Paid Date: 2025-04-14
+-------------------------------------
+Press 'Enter'to go back to the main menu
 </pre>
 ---
 
