@@ -2,7 +2,7 @@
 
 To run **ProjectIOU** locally, download the latest release from the following link:
 
-[Download ProjectIOU v1.0.0](https://github.com/thpauken/CS690-FinalProject-IOU/releases/tag/V1.0.0)
+[Download ProjectIOU v2.0.0](https://github.com/thpauken/CS690-FinalProject-IOU/releases/tag/V2.0.0)
 
 Make sure to download the `.zip` file to your machine.
 
