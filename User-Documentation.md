@@ -50,7 +50,7 @@ After successfully logging in or creating an account, you will see:
 <pre>
 > Expense Records
   Outstanding Debts
-  Reporting Activity
+  Payment Reporting
   Go Back
 </pre>
 ---
@@ -90,7 +90,7 @@ Select this to manage your expense records. You’ll be presented with:
 
 ---
 
-### 3. Reporting Activity
+### 3. Payment Reporting Activity
 
 Selecting this activity will display to the user a list of debts paid to them. 
 Example: 
