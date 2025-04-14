@@ -12,4 +12,5 @@
 ![Screenshot 2025-03-23 at 10 29 42 AM](https://github.com/user-attachments/assets/30570e90-416f-4d06-92dc-5b0117ea64de)
 
 # UC5: Payment Reporting
-![Screenshot 2025-03-23 at 10 37 44 AM](https://github.com/user-attachments/assets/f14a4eaf-c6c7-4eac-9048-3a8b14990653)
+![Screenshot 2025-04-14 at 2 57 05 AM](https://github.com/user-attachments/assets/b5557ed6-4c1d-482c-be8e-b8c5d27f2311)
+
