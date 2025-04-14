@@ -3,7 +3,7 @@
 
 
 # UC2: Creating Expense Records
-![Screenshot 2025-03-23 at 10 10 56 AM](https://github.com/user-attachments/assets/e760c2e5-6abc-47dd-ae9d-8000039b3883)
+![Screenshot 2025-04-14 at 3 00 01 AM](https://github.com/user-attachments/assets/e0830d4a-f513-4316-9b6b-ca8a1238e24f)
 
 # UC3: Updating Expense Records
 ![Screenshot 2025-03-23 at 10 23 01 AM](https://github.com/user-attachments/assets/55c296f9-b8c7-4343-949a-a75eeefb1fae)
