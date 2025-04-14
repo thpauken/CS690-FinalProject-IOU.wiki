@@ -6,7 +6,7 @@
 ![Screenshot 2025-04-14 at 3 00 01 AM](https://github.com/user-attachments/assets/e0830d4a-f513-4316-9b6b-ca8a1238e24f)
 
 # UC3: Deleting Expense Records
-![Screenshot 2025-03-23 at 10 23 01 AM](https://github.com/user-attachments/assets/55c296f9-b8c7-4343-949a-a75eeefb1fae)
+![Screenshot 2025-04-14 at 3 05 20 AM](https://github.com/user-attachments/assets/d998e564-d7af-44da-a272-e0077d30b0e1)
 
 # UC4: Outstanding Debts
 ![Screenshot 2025-03-23 at 10 29 42 AM](https://github.com/user-attachments/assets/30570e90-416f-4d06-92dc-5b0117ea64de)
