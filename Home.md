@@ -96,3 +96,12 @@ Description: User can view and search payment histories
 
 
 ## [Prototype Page](https://github.com/thpauken/CS690-FinalProject-IOU/wiki/Prototype#login-screen)
+
+
+## Future Considerations: 
+
+Based on original business requirement, functional, and non-functional requirements, V2 contains all features initially scoped at the start of this application; no features are missing. 
+
+Internal Ideas for V3: 
+- Search feature within Payment reporting
+- Ability to update / edit existing expense reports
