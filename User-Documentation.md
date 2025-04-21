@@ -122,5 +122,5 @@ Press 'Enter'to go back to the main menu
 
 ---
 
-This documentation covers all current features available in **Project IOU v1.0.0**.
+This documentation covers all current features available in **Project IOU v2.0.0**.
 Stay tuned for updates and future enhancements!
