@@ -38,8 +38,8 @@ For a detailed breakdown of the tech stack and project architecture, refer to th
 
 Developers should manually run all unit tests using the following command **before** submitting a pull request:
 
-```bash
-dotnet test
+``bash
+dotnet test``
 
 ## 5. Testing Guidelines
 
